@@ -88,4 +88,4 @@ Unlike simple Node.js wrappers, this project utilizes the power of **Spring Boot
 </div>
 
 ---
-*Developed by [ENC3LL](https://github.com/ENC3LL)*
+*Developed by [VYAREY](https://github.com/VYAREY)*
